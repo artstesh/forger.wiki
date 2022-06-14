@@ -1,5 +1,5 @@
 These pages provide the key docs for Forger:
-- Installation manual is [Installation]{https://github.com/artstesh/forger}
+- Installation manual is [Installation](https://github.com/artstesh/forger)
 - Quick samples of common tasks are in the [Cheat Sheet](https://github.com/artstesh/forger).
 - Potentially each major version is going to be described in separate articles/
 
