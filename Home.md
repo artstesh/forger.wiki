@@ -4,4 +4,4 @@ These pages provide the key docs for Forger:
 - Potentially each major version is going to be described in separate articles/
 
 ### Getting help
-If you faced with problems during using Forger, feel free to write me through Feedback [here]{https://artstesh.ru}
+If you faced with problems during using Forger, feel free to write me through Feedback [here](https://artstesh.ru)
