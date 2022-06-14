@@ -111,3 +111,7 @@ By default the length of arrays is 3, but you can set any value you want
    const text = Forger.create<number[]>({arrayLength: 6});
    // [ 543, 304, 502, 383, 734, 77 ]
 ```
+
+#### Settings combibation
+
+The create() takes object of type [SpoofSettings](https://github.com/artstesh/forger/blob/main/src/models/spoof.settings.ts), so you can combine sttings as you like
