@@ -1,4 +1,4 @@
-This page contains short code snippets that demonstrate AutoFixture features.
+This page contains short code snippets that demonstrate Forger features.
 
 ### String generation
 
@@ -110,6 +110,29 @@ By default the length of arrays is 3, but you can set any value you want
 ```typescript
    const text = Forger.create<number[]>({arrayLength: 6});
    // [ 543, 304, 502, 383, 734, 77 ]
+```
+
+### Circular dependencies
+
+By default Forger allows one level of CD, let's look at an example:
+
+```typescript
+   interface Test { child: InnerTest }
+   interface InnerTest { parent: Test }
+   const test = Forger.create<Test>();
+   // {child: {parent: {child: {parent: null}}}}
+```
+
+As you can see, instances are repeated once. You can change this behavior by setting an appropriate level of CD
+
+```typescript
+   const test = Forger.create<Test>({}, 2); // Yeah, that's the second parameter of create()
+```
+
+or forbid any repeats
+
+```typescript
+   const test = Forger.create<Test>({}, 0);
 ```
 
 #### Settings combibation
