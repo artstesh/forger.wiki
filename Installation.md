@@ -40,14 +40,12 @@ It seems that Angular doesn't like such approaches at all and made including of 
 ```json
 {
     "architect": {
-        // ...
         "build": {
             "test": "@angular-builders/custom-webpack:karma",
             "options": {
                 "customWebpackConfig": {
                     "path": "./test-mod.webpack.config.js"
                 }
-                ...
             }
         }
     }
@@ -57,12 +55,10 @@ It seems that Angular doesn't like such approaches at all and made including of 
 ```json
 {
   "compilerOptions": {
-  ...
     "plugins": [
       { "transform": "@artstesh/forger/lib/utils/transformer" }
     ]
   }
-  ...
 }
 ```
 That's it.
