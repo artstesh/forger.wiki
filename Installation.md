@@ -30,9 +30,7 @@ And... that's it! Not too much work, I believe) From this point you already can 
 
 It seems that Angular doesn't like such approaches at all and made including of transformations really painful. So the instruction is going to be longer than for the Jest. For now I suppose to use [ng-custom-transformers](https://www.npmjs.com/package/ng-custom-transformers), but in future releases I'm going to simplify installation. Let's start
 
-1. ```console 
-npm i @artstesh/forger @angular-builders/custom-webpack ng-custom-transformers@1.0.2 -D 
-```
+1. `npm i @artstesh/forger @angular-builders/custom-webpack ng-custom-transformers@1.0.2 -D`
 2. Create file `test-mod.webpack.config.js`(or any other name) in the root. You can put it anywhere, but be cautions at the step 3 and look thoroughly at the `path`.
 ```javascript
    const {AngularCustomTransformers} = require("ng-custom-transformers");   
