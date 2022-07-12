@@ -40,8 +40,8 @@ It seems that Angular doesn't like such approaches at all and made including of 
 ```json
 {
     "architect": {
-        "build": {
-            "test": "@angular-builders/custom-webpack:karma",
+        "test": {
+            "builder": "@angular-builders/custom-webpack:karma",
             "options": {
                 "customWebpackConfig": {
                     "path": "./test-mod.webpack.config.js"
