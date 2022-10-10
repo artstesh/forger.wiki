@@ -20,7 +20,7 @@ Default length is 10, but you can set any value you want
 
 #### Exclude special symbols from a string
 
-By default special symbols(~!@#$%^&*()_+-=[]\{}|;:'",./<>?) are included into generated string, but you can forbid that
+By default, special symbols(~!@#$%^&*()_+-=[]\{}|;:'",./<>?) are included into generated string, but you can forbid that
 
 ```typescript
    const text = Forger.create<string>({stringSpecial: false});
@@ -29,7 +29,7 @@ By default special symbols(~!@#$%^&*()_+-=[]\{}|;:'",./<>?) are included into ge
 
 #### Exclude numbers from a string
 
-By default numbers are included into generated string, but you can forbid that
+By default, numbers are included into the generated string, but you can forbid that
 
 ```typescript
    const text = Forger.create<string>({stringNumbers: false});
@@ -38,7 +38,7 @@ By default numbers are included into generated string, but you can forbid that
 
 #### Exclude lowercase from a string
 
-By default lowercase letters are included into generated string, but you can forbid that
+By default, lowercase letters are included into the generated string, but you can forbid that
 
 ```typescript
    const text = Forger.create<string>({stringLowCase: false});
@@ -47,7 +47,7 @@ By default lowercase letters are included into generated string, but you can for
 
 #### Exclude uppercase from a string
 
-By default uppercase letters are included into generated string, but you can forbid that
+By default, uppercase letters are included into the generated string, but you can forbid that
 
 ```typescript
    const text = Forger.create<string>({stringLowCase: false});
@@ -58,7 +58,7 @@ By default uppercase letters are included into generated string, but you can for
 
 #### Setting the maximum value for numbers
 
-By default maximum value is 1000, but you can set any value you want
+By default, the maximum value is 1000, but you can set any value you want
 
 ```typescript
    const text = Forger.create<number>({numberMax: 10});
@@ -67,7 +67,7 @@ By default maximum value is 1000, but you can set any value you want
 
 #### Setting the minimum value for numbers
 
-By default minimum value is 1, but you can set any value you want
+By default, the minimum value is 1, but you can set any value you want
 
 ```typescript
    const text = Forger.create<number>({numberMin: 100});
@@ -76,7 +76,7 @@ By default minimum value is 1, but you can set any value you want
 
 #### Setting whether numbers are fractional
 
-By default numbers aren't fractional, but you can change it
+By default, numbers aren't fractional, but you can change it
 
 ```typescript
    const text = Forger.create<number>({numberFloat: true});
@@ -87,7 +87,7 @@ By default numbers aren't fractional, but you can change it
 
 #### Setting minimum date
 
-By default minimum date is 1/1/2000, but you can set any value you want
+By default, minimum date is 1/1/2000, but you can set any value you want
 
 ```typescript
    const text = Forger.create<Date>({dateMin: new Date(2022,0,1)});
@@ -96,7 +96,7 @@ By default minimum date is 1/1/2000, but you can set any value you want
 
 #### Setting maximum date
 
-By default maximum date is 1/1/4000, but you can set any value you want
+By default, maximum date is 1/1/4000, but you can set any value you want
 
 ```typescript
    const text = Forger.create<Date>({dateMax: new Date(2020,0,1)});
@@ -105,7 +105,7 @@ By default maximum date is 1/1/4000, but you can set any value you want
 
 ### Arrays generation
 
-By default the length of arrays is 3, but you can set any value you want
+By default, the length of arrays is 3, but you can set any value you want
 
 ```typescript
    const text = Forger.create<number[]>({arrayLength: 6});
@@ -114,7 +114,7 @@ By default the length of arrays is 3, but you can set any value you want
 
 ### Circular dependencies
 
-By default Forger allows one level of CD, let's look at an example:
+By default, Forger allows one level of CD, let's look at an example:
 
 ```typescript
    interface Test { child: InnerTest }
@@ -145,6 +145,6 @@ Starting from version 1.1.0 generics are supported by the lib.
 ```
 
 
-#### Settings combibation
+#### Settings combination
 
 The create() takes object of type [SpoofSettings](https://github.com/artstesh/forger/blob/main/src/models/spoof.settings.ts), so you can combine sttings as you like
