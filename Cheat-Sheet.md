@@ -135,6 +135,16 @@ or forbid any repeats
    const test = Forger.create<Test>({}, 0);
 ```
 
+### Generic objects
+Starting from version 1.1.0 generics are supported by the lib.
+
+```typescript
+   interface Test<T>{field: T}
+   const result = Forger.create<Test<string>>()!;
+   // { field: '^M>-\\S4aW#' }
+```
+
+
 #### Settings combibation
 
 The create() takes object of type [SpoofSettings](https://github.com/artstesh/forger/blob/main/src/models/spoof.settings.ts), so you can combine sttings as you like
