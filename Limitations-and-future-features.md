@@ -1,2 +1,2 @@
 ### Faking of methods
-   I don't guarantee forgery of methods. If you want to fake services, I recommend using of something like [ts-mockito](https://github.com/NagRock/ts-mockito). Probably I'll implement an appropriate mechanisms, but I don't think it is really important at the moment;
+   I don't guarantee forgery of methods. If you want to fake services, I recommend using of something like [ts-mockito](https://github.com/NagRock/ts-mockito). Probably I'll implement appropriate mechanisms, but I don't think it is really important at the moment;
