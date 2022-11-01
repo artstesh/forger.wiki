@@ -135,6 +135,10 @@ or forbid any repeats
    const test = Forger.create<Test>({}, 0);
 ```
 
+#### Settings combination
+
+The create() takes object of type [SpoofSettings](https://github.com/artstesh/forger/blob/main/src/models/spoof.settings.ts), so you can combine sttings as you like
+
 ### Generic objects
 Starting from version 1.1.0 generics are supported by the lib.
 
@@ -144,7 +148,42 @@ Starting from version 1.1.0 generics are supported by the lib.
    // { field: '^M>-\\S4aW#' }
 ```
 
+### Set specific values of properties
 
-#### Settings combination
+Starting from version 1.2.0 there is a new method appeared in the library - ```createWith()```. All the parameters are totally the same as the ```create()``` method has; but the new one returns an object of type [CreateWithModel](https://github.com/artstesh/forger/blob/main/src/models/create-with.model.ts), that allows to make a chain of configuring of props of an object.
 
-The create() takes object of type [SpoofSettings](https://github.com/artstesh/forger/blob/main/src/models/spoof.settings.ts), so you can combine sttings as you like
+#### Base example
+```typescript
+   interface Test {prop: string, other: string}
+   const obj = Forger.createWith<Test>().with(t => t.prop = 'custom').result();
+   // {"other":"ptON'U<[kD","prop":"custom"}
+```
+
+Take into account the final part of the expression - ```result()``` returns the final object that we want to get.
+
+#### Chain of ```with()```
+
+```typescript
+   interface Test {prop: string, other: string}
+   const obj = Forger.createWith<Test>()
+      .with(t => t.prop = 'custom')
+      .with(t => t.other = 'other custom')
+      .result();
+   // {"prop":"custom","other":"other custom"}
+```
+
+#### Forbid a prop definition
+```typescript
+   interface Test {prop?: string, other: string}
+   const obj = Forger.createWith<Test>().with(t => t.prop = undefined).result();
+   // {"other":"0Ipr1w8PMf"}
+```
+
+#### Combine ```createWith()``` and ```create()```
+```typescript
+   interface Test {prop: string, other: string}
+   const obj = Forger.createWith<Test>({stringLength: 2})
+      .with(t => t.prop = Forger.create<string>({stringSpecial: false})!)
+      .result();
+   // {"other":";^","prop":"1M6PpUBNZ3"}
+```
